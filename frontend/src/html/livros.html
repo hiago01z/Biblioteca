@@ -7,22 +7,28 @@
     <meta name="author" content="Hiago Almeida Chaves">
     <meta name="description" content="Biblioteca feita por Hiago Almeida">
     <link rel="icon" href="/static/icons/icon.png" type="image/png">
+    <link rel="stylesheet" href="src/css/global.css">
+    <link rel="stylesheet" href="src/css/livros.css">
     <title>Biblioteca - Livros</title>
 </head>
 
 <body>
     <header>
-        <a href="/"> <img src="#" alt="logo">
-            <h1>Biblioteca</h1>
-        </a>
-        <button>...</button>
-        <nav>
-            <ul>
-                <li> <a href="../">Início</a></li>
-                <li> <a href="/livros">Livros</a></li>
-                <li> <a href="/autores">Autores</a></li>
-            </ul>
-        </nav>
+        <div class="topo-container">
+            <a href="/"> <img src="#" alt="logo">
+                <h1>Biblioteca</h1>
+            </a>
+            <div class="menu-nav">
+                <button>...</button>
+                <nav>
+                    <ul>
+                        <li> <a href="../">Início</a></li>
+                        <li> <a href="/livros">Livros</a></li>
+                        <li> <a href="/autores">Autores</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
         <section class="pesquisa-container">
             <input class="barra-pesquisa" type="search" placeholder="pesquisar livro...">
             <button>buscar</button>
